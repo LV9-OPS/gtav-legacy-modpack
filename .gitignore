@@ -1,0 +1,25 @@
+# Liste blanche : seuls le code et les outils ecrits pour ce modpack sont versionnes.
+# Jamais : mods / fichiers du jeu (Rockstar, auteurs tiers), sauvegardes, logs, diagnostics, sauvegardes de fichiers.
+/*
+!/.gitignore
+!/.github/
+!/ScriptsSrc/
+/ScriptsSrc/out/
+!/Modpack_GTAV_Legacy_3889/
+/Modpack_GTAV_Legacy_3889/*
+!/Modpack_GTAV_Legacy_3889/*.bat
+!/Modpack_GTAV_Legacy_3889/*.ps1
+!/Modpack_GTAV_Legacy_3889/README.md
+!/Modpack_GTAV_Legacy_3889/PROMPT_CLAUDE_PC2.md
+!/Tools/
+/Tools/*
+!/Tools/*.ps1
+!/Tools/*.sh
+!/Tools/src/
+/Tools/src/*
+!/Tools/src/GtaTex/
+!/Tools/src/ImmersiveHUD/
+bin/
+obj/
+# script d'un auteur tiers (mod FoSA Shelter)
+/ScriptsSrc/FoSAShelter.3.cs
